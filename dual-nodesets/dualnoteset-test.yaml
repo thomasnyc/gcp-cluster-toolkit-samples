@@ -20,7 +20,7 @@
 blueprint_name: node2set-test
 
 vars:
-  project_id: thomashk-mig ## Set GCP Project ID Here ##
+  project_id: ## Set GCP Project ID Here ##
   deployment_name: node2set
   region: us-central1
   zone: us-central1-a
